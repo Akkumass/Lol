@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08080b" />
+  <meta name="description" content="VILLUH — personal portfolio." />
+  <title>VILLUH — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">V<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">ABOUT</a>
+      <a href="#interests">INTERESTS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <span class="availability"><i></i> ONLINE</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-meta reveal">
+        <span>PERSONAL PORTFOLIO</span>
+        <span>KERALA, INDIA · <span id="clock">--:--</span></span>
+      </div>
+
+      <div class="hero-center">
+        <p class="eyebrow reveal">WELCOME TO MY LITTLE CORNER OF THE INTERNET</p>
+        <h1 class="hero-title" aria-label="VILLUH">
+          <span class="letter">V</span><span class="letter">I</span><span class="letter">L</span><span class="letter">L</span><span class="letter">U</span><span class="letter">H</span><span class="period">.</span>
+        </h1>
+        <div class="hero-bottom reveal">
+          <p>Just a soul making<br>something out of everything.</p>
+          <a class="scroll-link" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="orbit orbit-one" aria-hidden="true"></div>
+      <div class="orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-index">01 / 03</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-label reveal"><span>01</span> / ABOUT ME</div>
+      <div class="intro-content reveal">
+        <p class="big-copy">I’m <span class="muted">VILLUH</span> — curious by nature, creative by choice, and always exploring what’s next.</p>
+        <p class="small-copy">This is my digital space. A collection of the things I like, the ideas I’m exploring, and a little bit of my world. More chapters coming soon.</p>
+      </div>
+    </section>
+
+    <section class="interests section" id="interests">
+      <div class="section-label reveal"><span>02</span> / THINGS I LIKE</div>
+      <div class="interest-list">
+        <article class="interest reveal"><span>01</span><h2>DESIGN <em>&</em> AESTHETICS</h2><span class="arrow">↗</span></article>
+        <article class="interest reveal"><span>02</span><h2>MUSIC <em>&</em> MOOD</h2><span class="arrow">↗</span></article>
+        <article class="interest reveal"><span>03</span><h2>GAMES <em>&</em> DIGITAL WORLDS</h2><span class="arrow">↗</span></article>
+        <article class="interest reveal"><span>04</span><h2>LEARNING <em>&</em> CREATING</h2><span class="arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark reveal">“</div>
+      <p class="quote reveal">MAKE YOUR OWN<br><span>UNIVERSE.</span></p>
+      <span class="quote-caption reveal">A REMINDER TO KEEP GOING.</span>
+      <div class="stars" aria-hidden="true">✳　·　✦　·　✳</div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-label reveal"><span>03</span> / FIND ME</div>
+      <div class="contact-content reveal">
+        <p class="eyebrow">HAVE SOMETHING TO SAY?</p>
+        <h2>LET’S<br>CONNECT<span>.</span></h2>
+        <p class="small-copy">Add your social links below and make this space yours.</p>
+        <div class="socials">
+          <!-- Replace # with your real profile links -->
+          <a href="#" target="_blank" rel="noreferrer">DISCORD ↗</a>
+          <a href="#" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+          <a href="mailto:hello@example.com">EMAIL ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home">V<span>.</span></a>
+    <span>© <span id="year"></span> VILLUH. ALL RIGHTS RESERVED.</span>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <button class="music-button" id="musicButton" type="button" aria-label="Play music">
+    <span class="music-icon">♫</span>
+    <span class="music-text">PLAY MUSIC</span>
+    <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="backgroundMusic" src="/song.mp3" preload="none" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
